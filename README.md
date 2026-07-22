@@ -2,7 +2,7 @@
 
 Final-year B.Tech CSE (AI) student building AI systems that solve real user problems rather than simply demonstrating models.
 
-Currently building a **Self-Determination Theory-grounded AI placement preparation platform** focused on personalized learning, motivation, and long-term engagement.
+Currently building a **Self-Determination Theory-grounded AI placement preparation platform** focused on personalized learning, motivation, and long-term engagement while exploring **vision-based image-goal navigation for autonomous robots through reinforcement learning**.
 
 My interests include interactive design systems, human-centered AI, reinforcement learning for robotics, and constraint-first system architecture. I enjoy breaking complex problems into small, executable micro-tasks and designing products that people will actually use.
 
