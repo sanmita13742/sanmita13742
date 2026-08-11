@@ -13,7 +13,6 @@ I enjoy working across AI, software engineering, and product design-combining te
 ## Socials
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sanmita-gnanasundaram)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/sanmmita)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sanmitagj@gmail.com)
 
 ## Tech Stack
@@ -51,8 +50,4 @@ I enjoy working across AI, software engineering, and product design-combining te
 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=sanmita13742&theme=merko&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
----
 
-> *"Great systems aren't built by solving the hardest problem first. They're built by solving the right constraints in the right order."*
-
----
